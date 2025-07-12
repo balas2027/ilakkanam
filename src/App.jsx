@@ -13,7 +13,7 @@ import Footer from "./components/Footer";
 import "./App.css";
 import InternshipForm from "./components/Internship/Internshipform";
 import CertificateVerification from './components/CertificateVerification'
-import NotFound from "./NotFound";
+import NotFound from "./components/NotFound";
 
 function App() {
   return (
