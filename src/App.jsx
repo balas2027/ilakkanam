@@ -13,7 +13,7 @@ import Footer from "./components/Footer";
 import "./App.css";
 import InternshipForm from "./components/Internship/Internshipform";
 import CertificateVerification from './components/CertificateVerification'
-
+import NotFound from "./NotFound";
 
 function App() {
   return (
@@ -31,6 +31,7 @@ function App() {
           <Route path="/contactus" element={<Contactus />} />
           <Route path="/internship_apply" element={<InternshipForm />} />
           <Route path="/verify_certificate" element={<CertificateVerification />} />
+            <Route path="*" element={<NotFound />} /> {/* Fallback */}
         </Routes>
         <Footer />
       </div>
