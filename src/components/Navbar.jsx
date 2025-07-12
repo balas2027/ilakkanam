@@ -132,10 +132,11 @@ function Example() {
                               location.pathname === item.href
                                 ? "underline underline-offset-4 bg-white text-black"
                                 : "text-gray-300 ",
-                              "rounded-md px-3 group py-2 text-sm font-medium cursor-pointer hover:bg-white transition-all duration-300  hover:text-black"
+                              "rounded-md px-3 relative overflow-hidden group py-2 text-sm font-medium cursor-pointer transition-all duration-300  hover:text-black"
                             )}
                           >
                             {item.name}
+                          <div className="absolute h-full w-full top-0 left-0 rounded-lg -translate-10 md:block hidden transition-all duration-1000  -z-5 group-hover:translate-0 opacity-0 group-hover:opacity-100 bg-white"></div>
                           </a>
                         ))}
                       </div>
