@@ -140,16 +140,34 @@ const Footer = () => {
 
         {/* Footer Bottom Bar */}
         <div className="border-t border-gray-800 mt-16 pt-8">
+          <div className="mb-8 max-w-5xl text-gray-400 text-sm leading-relaxed">
+            <h3 className="mb-3 text-base font-semibold text-white">Disclaimer</h3>
+            <p>
+              Some content, images, graphics, and other materials displayed on this website may be sourced from publicly available sources for informational, educational, or illustrative purposes. We do not claim ownership of third-party materials unless explicitly stated.
+            </p>
+            <p className="mt-3">
+              All trademarks, logos, images, and copyrighted materials belong to their respective owners. If you are the rightful owner of any content featured on this website and believe its use may infringe your copyright or intellectual property rights, please contact us.
+            </p>
+            <p className="mt-3">
+              Upon receiving a valid request, we will review the matter and take appropriate action, including removing or replacing the concerned content where necessary.
+            </p>
+            <p className="mt-3">
+              For copyright-related concerns or removal requests, please contact us at:{" "}
+              <a
+                href="mailto:ilakkanam.pvt.ltd@gmail.com"
+                className="font-medium text-pink-400 underline hover:text-pink-300"
+              >
+                ilakkanam.pvt.ltd@gmail.com
+              </a>
+            </p>
+            <p className="mt-3">
+              We respect intellectual property rights and are committed to addressing legitimate concerns promptly.
+            </p>
+          </div>
+
           <div className="flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
             <p className="text-gray-400 text-sm text-center sm:text-left">
-              © {year} Ilakkanam. All rights reserved. | Designed & Developed with ❤️ by{" "}
-              <a
-                href="https://balaskanthan.vercel.app"
-                className="underline text-pink-600 hover:text-blue-600 transition-all duration-1000"
-                aria-label="balaskanthan portfolio"
-              >
-                Balaskanthan AK.
-              </a>
+              © {year} Ilakkanam. All rights reserved.
             </p>
             <div className="flex flex-wrap justify-center sm:justify-end space-x-6">
               <HashLink to="/privacy" className="text-gray-400 hover:text-pink-400 text-sm transition-colors duration-200">
