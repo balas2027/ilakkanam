@@ -1,5 +1,4 @@
 import React from "react";
-import about from "../../assets/about.png";
 import { Link } from "react-router-dom";
 import styles from '../../css/home.module.css';
 import useScrollAnimation from "../../scrollanimation";
@@ -13,13 +12,6 @@ function Habout() {
   return (
     <>
       <div className="md:py-30 group flex lg:flex-row gap-10 flex-col items-center py-10 xl:max-w-7xl xl:mx-auto sm:mx-10 mx-3">
-        <div ref={ref2} className={`${isVisible1 ? styles['side-animation-show'] : styles['side-animation-']} image lg:w-1/2 flex items-center justify-center lg:h-150 md:h-130 h-100`} >
-          <img
-            src={about}
-            alt="About Us"
-            className="w-full h-full object-cover"
-          />
-        </div>
         <div ref={ref1} className={` ${isVisible1 ? styles['side-animation-content-show'] : styles['side-animation-content']} lg:w-1/2 flex flex-col items-center justify-center"`}>
                       <div className="space-y-6">
                 <div className="space-y-4">

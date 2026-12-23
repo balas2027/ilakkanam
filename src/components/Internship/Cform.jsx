@@ -385,11 +385,6 @@ const JobApplicationForm = () => {
                     "{testimonials[currentTestimonial].quote}"
                   </p>
                   <div className="flex items-center justify-center space-x-4">
-                    <img
-                      src={testimonials[currentTestimonial].image}
-                      alt={testimonials[currentTestimonial].name}
-                      className="w-12 h-12 rounded-full object-cover border-2 border-gray-200"
-                    />
                     <div className="text-left">
                       <p className="font-semibold text-gray-900">
                         {testimonials[currentTestimonial].name}

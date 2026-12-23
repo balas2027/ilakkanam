@@ -24,11 +24,6 @@ import React, { useState } from 'react';
       <div className="relative mb-6 lg:h-140 bg-gray-100  overflow-hidden shadow-lg">
         
         <div className="relativ aspect-video">
-          <img
-            src={images[activeIndex].url}
-            alt={`Gallery image ${activeIndex + 1}`}
-            className="w-full h-full object-cover transition-opacity duration-300"
-          />
           
           {/* Navigation Arrows */}
           
@@ -77,11 +72,6 @@ import React, { useState } from 'react';
                   : 'hover:ring-2 hover:ring-gray-300 hover:scale-102'
               }`}
             >
-              <img
-                src={image.url}
-                alt={`Thumbnail ${index + 1}`}
-                className="w-20 h-16 object-cover"
-              />
               {index === activeIndex && (
                 <div className="absolute inset-0 bg-blue-500/20"></div>
               )}

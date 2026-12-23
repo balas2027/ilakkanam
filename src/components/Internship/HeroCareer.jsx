@@ -1,6 +1,4 @@
 import React, { useRef } from "react";
-import carrer from "../../assets/career.png";
-import bgline from "../../assets/bg-line.png";
 import useScrollAnimation from "../../scrollanimation";
 import {ArrowRight} from 'lucide-react';
 import styles from '../../css/Internship.module.css';
@@ -37,10 +35,6 @@ import styles from '../../css/Internship.module.css';
         </div>
       </div>
       <div ref={ref2} className={`image  flex xl:justify-end justify-center relative w-full md:w-1/2 ${isVisible2 ? styles['side-animation-show'] : styles['side-animation']}`}>
-        <div className="absolute -z-10 h-[70%] w-[70%] xl:left-45 left-20 top-0">
-          <img src={bgline} alt="" />
-        </div>
-        <img src={carrer} alt="" />
       </div>
     </div>
   );

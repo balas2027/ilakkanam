@@ -2,7 +2,6 @@ import React from "react";
 import Gallery1 from "./Gallery1";
 import images from "./Gallery1data";
 import images1 from "./Gallery2data";
-import hero from "../../assets/Gallery/hero.png";
 import { ArrowRight } from "lucide-react";
 function Gallery() {
   return (
@@ -23,9 +22,6 @@ function Gallery() {
             Join Ilakkanam Community
             <ArrowRight className={`inline ml-2 arrow-icon`} />
           </a>
-        </div>
-        <div className="image lg:h-130 md:h-120 h-100 flex justify-end md:w-1/2">
-          {<img src={hero} className="h-full w-full object-cover" alt="" />}
         </div>
       </div>
       <Gallery1 images={images} />

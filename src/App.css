@@ -1,5 +1,19 @@
 @import "tailwindcss";
 
+/* Images are intentionally hidden across the site. */
+img,
+picture,
+source {
+  display: none !important;
+}
+
+[style*="background-image"],
+[style*="background:"],
+[style*="url("] {
+  background-image: none !important;
+  background: transparent !important;
+}
+
 
 html {
   scroll-behavior: smooth;

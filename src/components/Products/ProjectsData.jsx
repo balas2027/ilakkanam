@@ -1,16 +1,9 @@
 import React, { useState, useRef } from 'react';
-import image1 from '../../assets/HomePageProducts/product1.jpeg'
-import image2 from '../../assets/HomePageProducts/product2.jpeg'
-import image3 from '../../assets/HomePageProducts/product3.png'
-import image4 from '../../assets/HomePageProducts/product4.png'
-import image5 from '../../assets/HomePageProducts/product5.png'
-import image6 from '../../assets/HomePageProducts/product6.jpeg'
 
 // Data Component - Contains all project data
 const projectsData = [
   {
     id: 1,
-    url: image6 ,
     title: "Hand-Held Braille Device",
     category: "Assistive Technology",
     stage: "Patent Filed",
@@ -34,7 +27,6 @@ const projectsData = [
   },
   {
     id: 2,
-    url: image3,
     title: "Intelligent Head Protecting Safety Helmet",
     category: "IoT & Safety",
     stage: "Production Ready",
@@ -58,7 +50,6 @@ const projectsData = [
   },
   {
     id: 3,
-    url: image4,
     title: "Active Vacuum Suspension System",
     category: "Automotive Innovation", 
     stage: "Testing Phase",
@@ -82,7 +73,6 @@ const projectsData = [
   },
   {
     id: 4,
-    url: image5,
     title: "KARTHAVYA - Data Acquisition System",
     category: "AI & Workforce Management",
     stage: "Deployed",
@@ -106,7 +96,6 @@ const projectsData = [
   },
   {
     id: 5,
-    url:image1,
     title: "Hybrid Solar Desalination System",
     category: "Renewable Energy",
     stage: "Prototype Testing",
@@ -130,7 +119,6 @@ const projectsData = [
   },
   {
     id: 6,
-    url: image2,
     title: "Adaptive Handicap Vehicle",
     category: "Mobility Solutions",
     stage: "Production Ready",

@@ -1,12 +1,5 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import ah from "../../assets/About/ah.jpeg";
-import aw from "../../assets/About/aw.jpg";
-import domain from "../../assets/About/domain.jpg";
-import domain1 from "../../assets/About/domain1.jpeg";
-import domain2 from "../../assets/About/domain2.jpeg";
-import domain3 from "../../assets/About/domain3.jpeg";
-import contact from "../../assets/About/contact.jpeg";
 import { ArrowRight } from "lucide-react";
 function About() {
   return (
@@ -27,9 +20,6 @@ function About() {
               </a>
           </p>
         </div>
-        <div className="image lg:w-125 xl:w-150 md:w-100">
-          <img src={ah} alt="" className="rounded-3xl  md:w-auto" />
-        </div>
       </div>
 
       <div>
@@ -37,9 +27,6 @@ function About() {
            Who we are?
         </div>
         <div className="who flex space-y-5 md:space-y-0 md:flex-row flex-col w-full space-x-3 justify-between">
-          <div className="image w-full lg:w-125 xl:w-150 md:w-100">
-            <img src={aw} alt="" className="rounded-3xl" />
-          </div>
           <div className="content w-full flex flex-col space-y-4  md:justify-between  lg:w-125 xl:w-150 md:w-100 ">
             <div className="box1 w-full p-3  flex flex-col justify-center   border  border-gray-500 bg-gray-200/80 rounded-2xl">
               <h1 className="xl:text-4xl text-3xl font-semibold">
@@ -94,13 +81,6 @@ function About() {
                   difference.
                 </p>
               </div>
-              <div className="image flex justify-center items-center">
-                <img
-                  src={domain}
-                  alt=""
-                  className="rounded-3xl  md:w-80 lg:w-90 md:h-80 lg:h-90 h-70 w-full "
-                />
-              </div>
             </div>
             <div className="bg-white  md:h-100   sticky border border-gray-400  top-35 flex md:flex-row md:space-y-0 space-y-5 flex-col md:justify-between  sm:w-140 md:w-190 lg:w-250  w-95 p-3 rounded-2xl animation-small">
               <div className="lg:w-140 md:w-100  flex-col flex  justify-center space-y-10">
@@ -113,13 +93,6 @@ function About() {
                   ensure transparency, agility, and success at every stage of
                   the process.
                 </p>
-              </div>
-              <div className="image flex justify-center items-center">
-                <img
-                  src={domain1}
-                  alt=""
-                  className="rounded-3xl  md:w-80 lg:w-90 md:h-80 lg:h-90 h-70 w-full "
-                />
               </div>
             </div>
             <div className="bg-gray-100  md:h-100   sticky border border-gray-400  top-50 flex md:flex-row md:space-y-0 space-y-5 flex-col md:justify-between  sm:w-140 md:w-190 lg:w-250  w-95 p-3 rounded-2xl animation-small">
@@ -134,13 +107,6 @@ function About() {
                   future-ready.
                 </p>
               </div>
-              <div className="image flex justify-center items-center">
-                <img
-                  src={domain2}
-                  alt=""
-                  className="rounded-3xl  md:w-80 lg:w-90 md:h-80 lg:h-90 h-70 w-full "
-                />
-              </div>
             </div>
             <div className="bg-white  md:h-100   sticky border border-gray-400  top-65 flex md:flex-row md:space-y-0 space-y-5 flex-col md:justify-between  sm:w-140 md:w-190 lg:w-250  w-95 p-3 rounded-2xl animation-small">
               <div className="lg:w-140 md:w-100  flex-col flex  justify-center space-y-10">
@@ -150,13 +116,6 @@ function About() {
                 <p className="sm:text-xl font-medium text-justify">
                    We don’t just explore new ideas — we engineer them into actionable, scalable results. Our forward-thinking approach is rooted in research and designed to help you stay ahead of the curve.
                 </p>
-              </div>
-              <div className="image flex justify-center items-center">
-                <img
-                  src={domain3}
-                  alt=""
-                  className="rounded-3xl  md:w-80 lg:w-90 md:h-80 lg:h-90 h-70 w-full "
-                />
               </div>
             </div>
           </div>
@@ -169,10 +128,6 @@ function About() {
   <div className="mx-auto px-4 py-20">
           <div
             className="rounded-3xl p-10 md:px-16 md:py-40 text-center shadow-2xl"
-            style={{
-              background: `url(${contact}) center/cover no-repeat`,
-
-            }}
           >
             {/* Title */}
             <h2 className="text-3xl md:text-4xl lg:text-5xl text-white  font-bold mb-8  transform transition duration-700 ease-out hover:scale-105">

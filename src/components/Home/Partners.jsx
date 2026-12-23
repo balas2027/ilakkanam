@@ -1,8 +1,4 @@
 import React, { useEffect, useRef, useState } from "react";
-import partner1 from "../../assets/Partners/partner1.png";
-import partner2 from "../../assets/Partners/partner2.png";
-import partner3 from "../../assets/Partners/partner3.png";
-import partner4 from "../../assets/Partners/partner4.png";
 
 const LogoCarousel = () => {
   const carouselRef = useRef(null);
@@ -11,19 +7,15 @@ const LogoCarousel = () => {
   const logos = [
     {
       name: "Facebook",
-      colorSrc: partner1,
     },
     {
       name: "Disney",
-      colorSrc: partner2,
     },
     {
       name: "Airbnb",
-      colorSrc: partner3,
     },
     {
       name: "Apple",
-      colorSrc: partner4,
     },
   ];
 
@@ -84,20 +76,9 @@ const LogoCarousel = () => {
                       key={`${logo.name}-${index}`}
                       className="logo-item mx-8 transition-all duration-500 ease-in-out flex-shrink-0"
                     >
-                      <img
-                        src={logo.colorSrc}
-                        alt={logo.name}
-                        className={`max-w-none transition-all duration-500 transform ${
-                          isCenter
-                            ? "scale-110 opacity-100 filter-none"
-                            : "scale-100 opacity-60 grayscale"
-                        }`}
-                        style={{
-                          filter: isCenter
-                            ? "none"
-                            : "grayscale(100%) brightness(0.7)",
-                        }}
-                      />
+                      <span className="text-lg font-semibold text-white/80">
+                        {logo.name}
+                      </span>
                     </div>
                   );
                 })}

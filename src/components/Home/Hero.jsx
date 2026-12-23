@@ -3,18 +3,12 @@ import React from "react";
 // import { Boxes } from "../ui/backgroud-boxes";
 import { cn } from "../../lib/utils";
 import { Link } from "react-router-dom";
-import gridbg from "../../../public/gridbg.webp";
 import styles from "../../css/home.module.css";
 
 function IlakkanamHero() {
   return (
     <>
       <div className=" min-h-screen bg-slate-950 md:bg-transparent space-y-10 flex flex-col justify-center items-center relative py-20 ">
-        <img
-          src={gridbg}
-          className="-z-50 absolute  md:block hidden top-0 left-0 w-full h-full object-cover brightness-70"
-          alt=""
-        />
         <div className="xl:max-w-7xl backdrop-blur-[2px] text-center  xl:mx-auto sm:mx-20 mx-3">
           <h1
             className={`text-4xl ${styles["heading-animation"]}  md:text-6xl lg:text-7xl text-4xl font-bold text-white mb-4`}

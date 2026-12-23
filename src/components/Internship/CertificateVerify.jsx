@@ -1,5 +1,4 @@
 import React, { useRef } from "react";
-import carrer from "../../assets/png-confident-professional-woman-white_53876-524455.jpg";
 
 import useScrollAnimation from "../../scrollanimation";
 import { ArrowRight } from "lucide-react";
@@ -17,7 +16,6 @@ function Verify() {
           isVisible2 ? styles["side-animation-show"] : styles["side-animation"]
         }`}
       >
-        <img src={carrer} className="object-coover" alt="" />
       </div>
       <div
         ref={ref1}

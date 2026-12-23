@@ -1,6 +1,4 @@
 import React from "react";
-import phase1 from "../../assets/Products/phase1.png";
-import phase2 from "../../assets/Products/phase2.png";
 import {
   Search,
   Lightbulb,

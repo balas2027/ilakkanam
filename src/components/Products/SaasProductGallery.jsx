@@ -1,5 +1,4 @@
 import React, {useState,useRef} from "react";
-import Underline from '../../assets/underline.png'
 
 function SaasProductGallery({ projects }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -46,7 +45,6 @@ function SaasProductGallery({ projects }) {
     <div id="products" className="md:py-20 pu-10 group  bg-gradient-to-br from-white/8 via-black to-white/5 bg-black">
     <div className="text-transparent relative max-w-fit mx-auto  bg-clip-text bg-gradient-to-l from-white to-white/60 text-4xl sm:text-5xl text-center w-full font-bold">Explore Our Solutions
   <div className="absolute sm:left-auto left-10 sm:right-3 transform lg:opacity-0 lg:group-hover:opacity-100 transition-all duration-[2000ms] mt-1">
-    <img src={Underline} alt=""  />
   </div>
 
     </div>
@@ -56,11 +54,6 @@ function SaasProductGallery({ projects }) {
           {/* Left Side - Image */}
           <div className="relative">
             <div className="relative aspect-[4/3] bg-gray-50 rounded-lg overflow-hidden shadow-2xl">
-              <img
-                src={currentProject.url}
-                alt={currentProject.title}
-                className="w-full hover:scale-110  brightness-50 hover:brightness-100 h-full object-cover transition-all duration-1000"
-              />
               
               {/* Navigation Arrows */}
               <button
@@ -151,11 +144,6 @@ function SaasProductGallery({ projects }) {
                     : 'hover:ring-2 hover:ring-gray-300 hover:scale-102 shadow-lg'
                 }`}
               >
-                <img
-                  src={project.url}
-                  alt={project.title}
-                  className="w-full group-hover:scale-135 h-full object-cover transition-all duration-1000 group-hover:brightness-110"
-                />
                 
                 <div className={`absolute inset-0 transition-all duration-300 ${
                   index === activeIndex 
@@ -223,11 +211,6 @@ function SaasProductGallery({ projects }) {
 
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
-                  <img
-                    src={modalProject.url}
-                    alt={modalProject.title}
-                    className="w-full   aspect-[4/3] object-cover rounded-2xl mb-6"
-                  />
                 </div>
 
                 <div className="space-y-6">
